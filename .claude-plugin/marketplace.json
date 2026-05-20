@@ -1,0 +1,14 @@
+{
+  "name": "saltworks",
+  "owner": {
+    "name": "Saltworks Technologies",
+    "email": "marketing@saltworkstech.com"
+  },
+  "plugins": [
+    {
+      "name": "saltworks-brand",
+      "source": "./plugins/saltworks-brand",
+      "description": "Enforces Saltworks brand guidelines (colors, fonts, logos, deck template) for all PPTX generation. Uses template-XML clone-and-populate workflow to preserve the master theme."
+    }
+  ]
+}

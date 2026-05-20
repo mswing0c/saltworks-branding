@@ -1,0 +1,11 @@
+{
+  "name": "saltworks-brand",
+  "version": "0.1.0",
+  "description": "Saltworks Technologies brand enforcement: PPTX template-XML clone-and-populate, color palette, logo placement rules.",
+  "author": {
+    "name": "Saltworks Technologies",
+    "email": "marketing@saltworkstech.com"
+  },
+  "homepage": "https://github.com/saltworks/saltworks-claude-plugins",
+  "license": "Proprietary"
+}

@@ -1,0 +1,84 @@
+{
+  "source_of_truth": "ppt/theme/theme1.xml in SW_Deck_Template_2026.pptx",
+  "primary": {
+    "saltworks_blue": {
+      "hex": "#0878AE",
+      "theme_role": "accent1",
+      "usage": "Headings, accents, key visuals. Main brand color.",
+      "rgb": [8, 120, 174]
+    },
+    "accent_yellow": {
+      "hex": "#FDB913",
+      "theme_role": "accent2",
+      "usage": "Highlights or call-to-action only. Never dominant. Never as text on white.",
+      "rgb": [253, 185, 19]
+    }
+  },
+  "secondary": {
+    "light_blue": {
+      "hex": "#6EC1E4",
+      "theme_role": "accent3",
+      "usage": "Accent only. Backgrounds, charts, secondary design elements.",
+      "rgb": [110, 193, 228]
+    },
+    "soft_blue": {
+      "hex": "#A4CFDF",
+      "theme_role": "accent4",
+      "usage": "Accent only. Backgrounds, charts, secondary design elements.",
+      "rgb": [164, 207, 223]
+    },
+    "deep_navy": {
+      "hex": "#131D44",
+      "theme_role": "accent5",
+      "usage": "Backgrounds, charts, secondary design elements.",
+      "rgb": [19, 29, 68]
+    }
+  },
+  "neutral": {
+    "grey": {
+      "hex_theme": "#E8E8E8",
+      "hex_pdf_guide": "#EAEAEA",
+      "theme_role": "lt2",
+      "usage": "Use #E8E8E8 (matches theme1.xml). Marketing to confirm whether PDF guide should be updated.",
+      "status": "TBV: PDF says #eaeaea, template uses #E8E8E8."
+    },
+    "white": {
+      "hex": "#FFFFFF",
+      "usage": "Clean layouts with Saltworks Blue."
+    },
+    "black": {
+      "hex": "#000000",
+      "theme_role": "dk1 / dk2 (template uses #171717 near-black)",
+      "usage": "Body text in dark theme. Note: template uses #171717 not pure black."
+    }
+  },
+  "undocumented_in_pdf": {
+    "accent6_pale_yellow": {
+      "hex": "#FEE3A0",
+      "theme_role": "accent6",
+      "status": "TBV: Present in theme1.xml but not in Colour Guidelines PDF. Do not use until Marketing confirms."
+    },
+    "hyperlink": {
+      "hex": "#0878AE",
+      "theme_role": "hlink",
+      "usage": "Hyperlink color (same as Saltworks Blue)."
+    },
+    "followed_hyperlink": {
+      "hex": "#96607D",
+      "theme_role": "folHlink",
+      "usage": "Followed hyperlink color."
+    }
+  },
+  "pairing_rules": [
+    "Blue + White for clean layouts.",
+    "Yellow ONLY for emphasis. Never dominant.",
+    "Alternative blues (Light, Soft, Navy) as accent only.",
+    "No unapproved colors or gradients.",
+    "Maintain contrast for readability. Never yellow text on white."
+  ],
+  "fonts": {
+    "heading": "Aptos Display",
+    "body": "Aptos",
+    "source": "Microsoft 365 default. Available on all team machines without separate install."
+  }
+}
